@@ -1,0 +1,272 @@
+.admin-user-detail-container {
+  min-height: 100vh;
+  background-color: #f5f7fa;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.admin-back-link {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 500;
+  transition: opacity 0.3s;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.admin-back-link:hover {
+  opacity: 0.8;
+}
+
+/* User Info Section */
+.admin-user-info-section {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 30px;
+}
+
+.admin-user-info-section h3 {
+  color: #333;
+  font-size: 20px;
+  margin-bottom: 25px;
+  margin-top: 0;
+}
+
+.user-info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 25px;
+}
+
+.info-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.info-item label {
+  color: #666;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 8px;
+}
+
+.info-item p {
+  color: #333;
+  font-size: 16px;
+  margin: 0;
+  padding: 8px 12px;
+  background-color: #f8f9fa;
+  border-radius: 5px;
+  font-weight: 500;
+}
+
+/* Trips Section */
+.admin-trips-section {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.admin-trips-section h3 {
+  color: #333;
+  font-size: 20px;
+  margin-bottom: 25px;
+  margin-top: 0;
+}
+
+.admin-no-trips {
+  text-align: center;
+  padding: 40px 20px;
+  color: #999;
+  font-size: 16px;
+  background-color: #f8f9fa;
+  border-radius: 5px;
+}
+
+.admin-trips-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 25px;
+}
+
+.admin-trip-card {
+  background: #f8f9fa;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+  border: 1px solid #eee;
+}
+
+.admin-trip-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.trip-card-header {
+  padding: 15px;
+  background: white;
+  border-bottom: 1px solid #eee;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.trip-card-header h4 {
+  margin: 0 0 5px 0;
+  color: #333;
+  font-size: 16px;
+  flex: 1;
+}
+
+.admin-delete-trip-btn {
+  background-color: #ef5350;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.admin-delete-trip-btn:hover:not(:disabled) {
+  background-color: #c62828;
+}
+
+.admin-delete-trip-btn:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.admin-trip-card .trip-card-image {
+  width: 100%;
+  height: 140px !important;
+  object-fit: cover;
+  display: block;
+}
+
+.admin-trip-card .trip-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.trip-card-content {
+  padding: 15px;
+}
+
+.trip-card-content p {
+  margin: 8px 0;
+  font-size: 13px;
+  color: #555;
+  line-height: 1.5;
+}
+
+.trip-card-content strong {
+  color: #333;
+  font-weight: 600;
+}
+
+.trip-dates {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin: 10px 0;
+}
+
+.trip-dates p {
+  margin: 0;
+}
+
+.public-badge,
+.private-badge {
+  display: inline-block;
+  padding: 3px 8px;
+  border-radius: 3px;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-left: 5px;
+}
+
+.public-badge {
+  background-color: #c8e6c9;
+  color: #2e7d32;
+}
+
+.private-badge {
+  background-color: #ffccbc;
+  color: #d84315;
+}
+
+.admin-error-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+  text-align: center;
+}
+
+.admin-back-btn {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: #667eea;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: 500;
+  transition: background-color 0.3s;
+  display: inline-block;
+}
+
+.admin-back-btn:hover {
+  background-color: #764ba2;
+}
+
+.admin-error-message {
+  background-color: #fee;
+  color: #c33;
+  padding: 15px;
+  border-radius: 5px;
+  margin-bottom: 20px;
+  border-left: 4px solid #c33;
+  font-size: 14px;
+}
+
+@media (max-width: 768px) {
+  .admin-trips-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .user-info-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-main-content {
+    padding: 20px 10px;
+  }
+
+  .trip-card-header {
+    flex-direction: column;
+  }
+
+  .admin-delete-trip-btn {
+    width: 100%;
+    text-align: center;
+  }
+}
